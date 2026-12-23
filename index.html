@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UdyamMitra — Your Hyper-Local Business Decision Guide</title>
+  <meta name="description" content="Hyper-local business decision-support platform for first-time rural and semi-urban entrepreneurs in India. Don't start with a business. Start with your customer.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       GLOBAL HEADER & NAVIGATION
+       ========================================================================== -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="#" class="logo" data-view-target="landing">
+        <img src="assets/UdyamMitra(1).png" alt="UdyamMitra Logo" class="brand-logo-img">
+        <span class="logo-badge">BHARAT</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a class="nav-link active" data-view-target="landing" data-i18n="navHome">Home</a></li>
+        <li><a class="nav-link" data-view-target="results" data-i18n="navAnalysis">My Analysis</a></li>
+        <li><a class="nav-link" data-view-target="opportunities" data-i18n="navOpportunities">Opportunities</a></li>
+        <li><a class="nav-link" data-view-target="funding" data-i18n="navFunding">Funding</a></li>
+        <li><a class="nav-link" data-view-target="report" data-i18n="navReports">Reports</a></li>
+      </ul>
+
+      <div class="header-right">
+        <!-- Language Selector -->
+        <div class="lang-selector">
+          <button class="lang-btn" id="langBtn">
+            🌐 <span id="currentLangLabel">English</span> ▾
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <button class="lang-option active" data-lang="en">English</button>
+            <button class="lang-option" data-lang="hi">हिन्दी</button>
+          </div>
+        </div>
+
+        <!-- Login / Sign In Button & User Profile Badge -->
+        <button class="btn btn-outline btn-sm" data-view-target="login" id="headerLoginBtn">Sign In</button>
+        <button class="user-profile-btn" data-view-target="login" id="headerProfileBtn" title="Entrepreneur Profile" style="display: none;">
+          <span>👤 Navjot</span>
+        </button>
+
+        <button class="mobile-menu-toggle" id="mobileMenuBtn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       RESULTS SUB-NAVBAR TABS (Visible when analyzing business)
+       ========================================================================== -->
+  <nav class="results-nav-bar" id="resultsNavBar">
+    <div class="container">
+      <div class="results-tabs">
+        <button class="tab-btn active" data-view-target="results" data-i18n="tabOverview">📊 Overview</button>
+        <button class="tab-btn" data-view-target="market" data-i18n="tabCustomers">👥 Customers & Market</button>
+        <button class="tab-btn" data-view-target="opportunities" data-i18n="tabOpportunities">💡 Opportunities</button>
+        <button class="tab-btn" data-view-target="financial" data-i18n="tabFinancials">💰 Financials</button>
+        <button class="tab-btn" data-view-target="funding" data-i18n="tabSchemes">🏛️ Schemes & Loans</button>
+        <button class="tab-btn" data-view-target="risk" data-i18n="tabRisk">⚠️ Risk Matrix</button>
+        <button class="tab-btn" data-view-target="report" data-i18n="tabFinalReport">📄 Final Report</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ==========================================================================
+         PAGE 1 — LANDING PAGE
+         ========================================================================== -->
+    <section class="view-section active" id="view-landing">
+      <div class="hero-section">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-content">
+              <div class="hero-tag">
+                <span>🇮🇳</span> <span data-i18n="heroTagline">Your Hyper-Local Business Decision Guide</span>
+              </div>
+              <h1 class="hero-title">
+                <span data-i18n="heroTitleStart">Don’t Start With a Business.</span>
+                <span data-i18n="heroTitleEnd">Start With Your Customer.</span>
+              </h1>
+              <p class="hero-subheading" data-i18n="heroSubheading">
+                Understand your local customers, demand, market gaps, competition, financial feasibility and funding options before you invest with <strong>UdyamMitra</strong>.
+              </p>
+
+              <div class="hero-actions">
+                <button class="btn btn-primary btn-lg" data-view-target="questionnaire" data-i18n="btnStartAnalysis">
+                  Start My Business Analysis →
+                </button>
+                <a href="#howItWorks" class="btn btn-outline btn-lg" data-i18n="btnHowItWorks">
+                  How It Works
+                </a>
+              </div>
+
+              <div class="hero-trust-row">
+                <div class="hero-trust-item" data-i18n="trustLocalData">🟢 Verified Local Data</div>
+                <div class="hero-trust-item" data-i18n="trustGovtSchemes">🏛️ Matched Govt Schemes</div>
+                <div class="hero-trust-item" data-i18n="trustFinancialFit">📊 Simple Financial Fit</div>
+              </div>
+            </div>
+
+            <!-- Hero Visual Interactive Card -->
+            <div class="hero-visual-card">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                <strong style="font-size: 0.9rem; color: var(--primary-green);" data-i18n="radiusAnalysisTitle">Ludhiana District Radius Analysis</strong>
+                <span class="trust-badge verified" data-i18n="trustLocalData">🟢 Verified Data</span>
+              </div>
+
+              <div class="hero-map-snippet">
+                <div class="map-grid-bg"></div>
+                <div class="map-circle-overlay">
+                  <div class="map-center-pin"></div>
+                </div>
+                <div class="map-demand-pin pin-1">📍 High Demand</div>
+                <div class="map-demand-pin pin-2">📍 Customer Cluster</div>
+                <div class="map-demand-pin pin-3">📍 Supply Gap</div>
+              </div>
+
+              <div class="hero-metrics-grid">
+                <div class="hero-mini-stat">
+                  <label data-i18n="statHouseholds">Households</label>
+                  <val>18,450</val>
+                </div>
+                <div class="hero-mini-stat">
+                  <label data-i18n="statLocalDemand">Demand</label>
+                  <val style="color: var(--positive-green);">High</val>
+                </div>
+                <div class="hero-mini-stat">
+                  <label data-i18n="oppScoreLabel">Match Score</label>
+                  <val style="color: var(--accent-gold);">85/100</val>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HOW IT WORKS SECTION -->
+      <section class="how-it-works" id="howItWorks">
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="howItWorksTitle">How UdyamMitra Works</h2>
+            <p data-i18n="howItWorksSubtitle">Four simple steps to validate your business idea before putting in hard-earned money.</p>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-card">
+              <div class="step-num">01</div>
+              <h3 data-i18n="step1Title">Tell us about yourself</h3>
+              <p data-i18n="step1Desc">Share your background, location, skills and how much capital you are comfortable investing.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">02</div>
+              <h3 data-i18n="step2Title">Understand your local market</h3>
+              <p data-i18n="step2Desc">Our hyper-local data estimates household demand, local customer needs, and current competition.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">03</div>
+              <h3 data-i18n="step3Title">Find the right business opportunity</h3>
+              <p data-i18n="step3Desc">Get data-backed business suggestions ranked by opportunity score and market gap.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">04</div>
+              <h3 data-i18n="step4Title">Check money and funding</h3>
+              <p data-i18n="step4Desc">Calculate break-even timelines and match directly with eligible government loan subsidies.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==========================================================================
+         PAGE — PREMIUM LOGIN & SIGNUP VIEW
+         ========================================================================== -->
+    <section class="view-section" id="view-login">
+      <div class="container container-narrow">
+        <div class="login-card">
+          <div class="login-header">
+            <img src="assets/UdyamMitra(1).png" alt="UdyamMitra Brand Logo" class="login-logo-img">
+            <h2 class="login-title" id="authTitle">Welcome to UdyamMitra</h2>
+            <p class="login-subtitle" id="authSubtitle">Your Hyper-Local Business Decision Support Platform</p>
+          </div>
+
+          <div class="login-tabs">
+            <button class="login-tab-btn active" id="tabLoginBtn" data-i18n="tabSignIn">Sign In</button>
+            <button class="login-tab-btn" id="tabSignupBtn" data-i18n="tabCreateAccount">Create Account</button>
+          </div>
+
+          <!-- SIGN IN FORM -->
+          <form id="loginForm" class="auth-form active">
+            <div class="form-group">
+              <label class="form-label" for="loginIdentifier" data-i18n="labelMobileEmail">Mobile Number or Email</label>
+              <div class="input-with-icon">
+                <span class="input-icon">📱</span>
+                <input type="text" class="input-control" id="loginIdentifier" placeholder="Enter 10-digit mobile number or email" data-i18n-placeholder="placeholderMobileEmail" value="9876543210" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                <label class="form-label" for="loginPassword" style="margin-bottom: 0;" data-i18n="labelPassword">Password</label>
+                <a href="#" id="linkForgotPassword" style="font-size: 0.8rem; font-weight: 600; color: var(--primary-green);" data-i18n="linkForgotPass">Forgot Password?</a>
+              </div>
+              <div class="input-with-icon">
+                <span class="input-icon">🔒</span>
+                <input type="password" class="input-control" id="loginPassword" value="udyammitra2026" placeholder="Enter your password" data-i18n-placeholder="placeholderPassword" required>
+                <button type="button" class="btn-toggle-password" id="togglePasswordBtn" title="Show/Hide Password">👁️</button>
+              </div>
+            </div>
+
+            <div class="form-group" style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem;">
+              <input type="checkbox" id="rememberMe" checked style="accent-color: var(--primary-green);">
+              <label for="rememberMe" style="font-size: 0.85rem; color: var(--text-body); cursor: pointer;" data-i18n="labelKeepSigned">Keep me signed in on this device</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg" id="btnSubmitLogin" data-i18n="btnSubmitSignIn">
+              Sign In to UdyamMitra →
+            </button>
+
+            <p class="auth-footer-text">
+              <span data-i18n="textNoAccount">Don't have an account?</span> <a href="#" id="linkSwitchSignup" style="font-weight: 700; color: var(--primary-green);" data-i18n="linkSignUpFree">Sign Up Free</a>
+            </p>
+          </form>
+
+          <!-- SIGN UP FORM -->
+          <form id="signupForm" class="auth-form" style="display: none;">
+            <div class="form-group">
+              <label class="form-label" for="signupName" data-i18n="labelFullName">Full Name</label>
+              <div class="input-with-icon">
+                <span class="input-icon">👤</span>
+                <input type="text" class="input-control" id="signupName" placeholder="e.g. Navjot Singh" data-i18n-placeholder="placeholderFullName">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="signupMobile" data-i18n="labelMobile">Mobile Number</label>
+              <div class="input-with-icon">
+                <span class="input-icon">📱</span>
+                <input type="tel" class="input-control" id="signupMobile" placeholder="Enter 10-digit mobile number" data-i18n-placeholder="placeholderMobile">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="signupPassword" data-i18n="labelCreatePassword">Create Password</label>
+              <div class="input-with-icon">
+                <span class="input-icon">🔒</span>
+                <input type="password" class="input-control" id="signupPassword" placeholder="Minimum 6 characters" data-i18n-placeholder="placeholderCreatePassword">
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-accent btn-block btn-lg" id="btnSubmitSignup" data-i18n="btnSubmitSignUp">
+              Create Free Entrepreneur Account →
+            </button>
+
+            <p class="auth-footer-text">
+              <span data-i18n="textAlreadyRegistered">Already registered?</span> <a href="#" id="linkSwitchLogin" style="font-weight: 700; color: var(--primary-green);" data-i18n="navSignIn">Sign In</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PAGE 2 — USER QUESTIONNAIRE (5-Step Guided Wizard)
+         ========================================================================== -->
+    <section class="view-section" id="view-questionnaire">
+      <div class="container container-narrow">
+        <div class="wizard-card">
+          <!-- Step Indicator Tracker Header -->
+          <div class="wizard-tracker">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+              <span id="stepIndicatorText" style="font-weight: 800; color: var(--primary-green); font-size: 0.9rem;">Step 1 of 5</span>
+              <span style="font-size: 0.825rem; color: var(--text-muted);" data-i18n="qHeader">Guided Business Analysis</span>
+            </div>
+
+            <div class="wizard-steps-nav">
+              <div class="wizard-step-node active">
+                <div class="node-dot">1</div>
+                <span class="node-label" data-i18n="step1Node">About You</span>
+              </div>
+              <div class="wizard-step-node">
+                <div class="node-dot">2</div>
+                <span class="node-label" data-i18n="step2Node">Location</span>
+              </div>
+              <div class="wizard-step-node">
+                <div class="node-dot">3</div>
+                <span class="node-label" data-i18n="step3Node">Customers</span>
+              </div>
+              <div class="wizard-step-node">
+                <div class="node-dot">4</div>
+                <span class="node-label" data-i18n="step4Node">Business</span>
+              </div>
+              <div class="wizard-step-node">
+                <div class="node-dot">5</div>
+                <span class="node-label" data-i18n="step5Node">Investment</span>
+              </div>
+            </div>
+
+            <div class="progress-bar-wrapper">
+              <div class="progress-bar-fill" id="progressFill"></div>
+            </div>
+          </div>
+
+          <!-- STEP 1 — ABOUT YOU -->
+          <div class="q-step active" id="qStep1">
+            <h2 class="q-title" data-i18n="step1Header">Step 1 — Tell Us About Yourself</h2>
+            <p class="q-subtitle" data-i18n="step1SubHeader">This helps us tailor market opportunities to your background and experience.</p>
+
+            <div class="form-group">
+              <label class="form-label" data-i18n="qProfileLabel">What best describes you?</label>
+              <div class="options-grid">
+                <label class="option-card selected">
+                  <input type="radio" name="q_profile" value="Student / Young Entrepreneur" checked>
+                  <div class="option-info">
+                    <span class="option-title" data-i18n="profileStudent">Student / Young Entrepreneur</span>
+                    <span class="option-desc" data-i18n="profileStudentDesc">Looking for first business venture</span>
+                  </div>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="q_profile" value="Farmer">
+                  <div class="option-info">
+                    <span class="option-title" data-i18n="profileFarmer">Farmer / Agriculturalist</span>
+                    <span class="option-desc" data-i18n="profileFarmerDesc">Seeking allied agri-business opportunities</span>
+                  </div>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="q_profile" value="Working Professional">
+                  <div class="option-info">
+                    <span class="option-title" data-i18n="profilePro">Working Professional</span>
+                    <span class="option-desc" data-i18n="profileProDesc">Looking to start own enterprise</span>
+                  </div>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="q_profile" value="Existing Small Business Owner">
+                  <div class="option-info">
+                    <span class="option-title" data-i18n="profileOwner">Existing Small Business Owner</span>
+                    <span class="option-desc" data-i18n="profileOwnerDesc">Expanding existing operations</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-i18n="qExpLabel">Have you started a business before?</label>
+              <div class="options-grid-3">
+                <label class="option-card selected">
+                  <input type="radio" name="q_exp" value="No, this is my first business" checked>
+                  <span class="option-title" data-i18n="expNo">No, first time</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="q_exp" value="Yes">
+                  <span class="option-title" data-i18n="expYes">Yes, previously</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="q_exp" value="I currently run a small business">
+                  <span class="option-title" data-i18n="expRunning">Currently running</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-i18n="qGoalLabel">What is your main goal?</label>
+              <div class="options-grid">
+                <label class="option-card selected">
+                  <input type="radio" name="q_goal" value="Start a new business" checked>
+                  <span class="option-title" data-i18n="goalNewBiz">Start a new profitable business</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="q_goal" value="Find funding">
+                  <span class="option-title" data-i18n="goalFunding">Find government loan & funding</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 2 — LOCATION -->
+          <div class="q-step" id="qStep2">
+            <h2 class="q-title" data-i18n="step2Header">Step 2 — Where is Your Business Location?</h2>
+            <p class="q-subtitle" data-i18n="step2SubHeader">We analyze hyper-local demand based on your town and service radius.</p>
+
+            <div class="location-fields-grid">
+              <div class="form-group">
+                <label class="form-label" data-i18n="labelState">State</label>
+                <input type="text" class="input-control" id="locState" value="Punjab">
+              </div>
+              <div class="form-group">
+                <label class="form-label" data-i18n="labelDistrict">District</label>
+                <input type="text" class="input-control" id="locDistrict" value="Ludhiana">
+              </div>
+              <div class="form-group">
+                <label class="form-label" data-i18n="labelTehsil">Block / Tehsil</label>
+                <input type="text" class="input-control" id="locTehsil" value="Jagraon">
+              </div>
+              <div class="form-group">
+                <label class="form-label" data-i18n="labelTown">Village / Town</label>
+                <input type="text" class="input-control" id="locTown" value="Sidwan Bet">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-i18n="qRadiusLabel">How far are you willing to serve customers?</label>
+              <div class="radius-picker">
+                <button type="button" class="radius-btn" data-radius="2" data-i18n="radius2km">2 km Radius</button>
+                <button type="button" class="radius-btn selected" data-radius="5" data-i18n="radius5km">5 km Radius</button>
+                <button type="button" class="radius-btn" data-radius="10" data-i18n="radius10km">10 km Radius</button>
+              </div>
+            </div>
+
+            <div class="map-preview-box">
+              <div class="map-grid-bg"></div>
+              <div class="map-circle-overlay" id="mapRadiusCircle" style="width: 140px; height: 140px;">
+                <div class="map-center-pin"></div>
+              </div>
+              <span style="position: absolute; bottom: 8px; right: 12px; font-size: 0.75rem; font-weight: 700; background: white; padding: 2px 8px; border-radius: 4px; border: 1px solid var(--border-color);" id="radiusDisplayVal">5 km Service Zone</span>
+            </div>
+          </div>
+
+          <!-- STEP 3 — CUSTOMERS -->
+          <div class="q-step" id="qStep3">
+            <h2 class="q-title" data-i18n="step3Header">Step 3 — Who Do You Want To Serve?</h2>
+            <p class="q-subtitle" data-i18n="step3SubHeader">Select your target customer segments (select all that apply).</p>
+
+            <div class="form-group">
+              <label class="form-label" data-i18n="qCustomersLabel">Target Customer Segments</label>
+              <div class="options-grid">
+                <label class="option-card selected">
+                  <input type="checkbox" name="q_customers" value="families" checked>
+                  <span class="option-title" data-i18n="custFamilies">🏡 Local Families & Households</span>
+                </label>
+                <label class="option-card selected">
+                  <input type="checkbox" name="q_customers" value="farmers" checked>
+                  <span class="option-title" data-i18n="custFarmers">🌾 Farmers & Livestock Owners</span>
+                </label>
+                <label class="option-card">
+                  <input type="checkbox" name="q_customers" value="students">
+                  <span class="option-title" data-i18n="custStudents">🎓 Students & Hostels</span>
+                </label>
+                <label class="option-card">
+                  <input type="checkbox" name="q_customers" value="shops">
+                  <span class="option-title" data-i18n="custShops">🏪 Local Shops & Retailers</span>
+                </label>
+                <label class="option-card">
+                  <input type="checkbox" name="q_customers" value="restaurants">
+                  <span class="option-title" data-i18n="custRestaurants">🍽️ Dhabas & Restaurants</span>
+                </label>
+                <label class="option-card">
+                  <input type="checkbox" name="q_customers" value="healthcare">
+                  <span class="option-title" data-i18n="custHealthcare">🏥 Clinics & Healthcare</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-i18n="qTimeLabel">How much time can you give?</label>
+              <div class="options-grid-3">
+                <label class="option-card selected">
+                  <input type="radio" name="q_time" value="full_time" checked>
+                  <span class="option-title" data-i18n="timeFull">Full-time</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="q_time" value="part_time">
+                  <span class="option-title" data-i18n="timePart">Part-time</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="q_time" value="family_managed">
+                  <span class="option-title" data-i18n="timeFamily">Family-managed</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 4 — BUSINESS IDEA -->
+          <div class="q-step" id="qStep4">
+            <h2 class="q-title" data-i18n="step4Header">Step 4 — Business Idea Preference</h2>
+            <p class="q-subtitle" data-i18n="step4SubHeader">Do you already have a specific business in mind?</p>
+
+            <div class="options-grid" style="margin-bottom: 1.5rem;">
+              <label class="option-card selected" id="ideaYesCard">
+                <input type="radio" name="q_has_idea" value="yes" checked>
+                <div class="option-info">
+                  <span class="option-title" data-i18n="ideaYesTitle">💡 Yes, I have an idea</span>
+                  <span class="option-desc" data-i18n="ideaYesDesc">I want to evaluate a specific business idea in my area.</span>
+                </div>
+              </label>
+              <label class="option-card" id="ideaNoCard">
+                <input type="radio" name="q_has_idea" value="no">
+                <div class="option-info">
+                  <span class="option-title" data-i18n="ideaNoTitle">🔍 No, suggest for me</span>
+                  <span class="option-desc" data-i18n="ideaNoDesc">Find top business opportunities based on market gap analysis.</span>
+                </div>
+              </label>
+            </div>
+
+            <div id="ideaDetailsInput">
+              <div class="form-group">
+                <label class="form-label" data-i18n="qCustomIdeaLabel">What business are you thinking about?</label>
+                <input type="text" class="input-control" id="customIdeaInput" value="Dairy farming & fresh milk delivery" data-i18n-placeholder="customIdeaPlaceholder">
+              </div>
+            </div>
+
+            <div id="ideaNoNotice" style="display: none; background-color: var(--primary-green-light); padding: 1rem; border-radius: 8px; color: var(--primary-green); font-weight: 600; font-size: 0.9rem;" data-i18n="ideaNoNoticeText">
+              “No problem. UdyamMitra will analyze local market gaps and recommend top opportunities for your area.”
+            </div>
+          </div>
+
+          <!-- STEP 5 — INVESTMENT -->
+          <div class="q-step" id="qStep5">
+            <h2 class="q-title" data-i18n="step5Header">Step 5 — Investment & Financial Needs</h2>
+            <p class="q-subtitle" data-i18n="step5SubHeader">How much capital can you comfortably invest yourself?</p>
+
+            <div class="form-group">
+              <label class="form-label" data-i18n="qInvestLabel">How much can you invest yourself?</label>
+              <div class="options-grid">
+                <label class="option-card">
+                  <input type="radio" name="q_investment" value="below_50k">
+                  <span class="option-title" data-i18n="investBelow50k">Below ₹50,000</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="q_investment" value="50k_1lakh">
+                  <span class="option-title" data-i18n="invest50k_1L">₹50,000 – ₹1 Lakh</span>
+                </label>
+                <label class="option-card selected">
+                  <input type="radio" name="q_investment" value="1_3_lakh" checked>
+                  <span class="option-title" data-i18n="invest1_3L">₹1 – ₹3 Lakh</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="q_investment" value="3_5_lakh">
+                  <span class="option-title" data-i18n="invest3_5L">₹3 – ₹5 Lakh</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="q_investment" value="5_10_lakh">
+                  <span class="option-title" data-i18n="invest5_10L">₹5 – ₹10 Lakh</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="q_investment" value="above_10lakh">
+                  <span class="option-title" data-i18n="investAbove10L">Above ₹10 Lakh</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-i18n="qNeedLoanLabel">Would you need a government loan or funding?</label>
+              <div class="options-grid-3">
+                <label class="option-card selected">
+                  <input type="radio" name="q_need_loan" value="yes" checked>
+                  <span class="option-title" data-i18n="loanYes">Yes, loan needed</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="q_need_loan" value="no">
+                  <span class="option-title" data-i18n="loanNo">No loan needed</span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="q_need_loan" value="not_sure">
+                  <span class="option-title" data-i18n="loanNotSure">Not sure</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Wizard Actions -->
+          <div class="wizard-actions">
+            <button type="button" class="btn btn-outline" id="btnPrevStep" style="visibility: hidden;" data-i18n="btnBack">
+              ← Back
+            </button>
+            <button type="button" class="btn btn-primary" id="btnNextStep" data-i18n="btnContinue">
+              Continue →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         ANALYSIS PROCESSING SCREEN (Animated Checkpoints)
+         ========================================================================== -->
+    <section class="view-section" id="view-analysis">
+      <div class="container container-narrow">
+        <div class="analysis-card">
+          <div class="analysis-spinner-box">
+            <div class="spinner-circle"></div>
+          </div>
+
+          <span class="analysis-header-badge">Analyzing Your Business</span>
+          <h2 class="analysis-title">Understanding Your Local Market…</h2>
+          <p class="analysis-subtitle">UdyamMitra is calculating hyper-local customer demand, competition saturation, and loan subsidies.</p>
+
+          <div class="analysis-checklist">
+            <div class="analysis-check-item"><span class="check-icon">•</span> Understanding your location</div>
+            <div class="analysis-check-item"><span class="check-icon">•</span> Studying local consumers</div>
+            <div class="analysis-check-item"><span class="check-icon">•</span> Finding customer segments</div>
+            <div class="analysis-check-item"><span class="check-icon">•</span> Estimating demand</div>
+            <div class="analysis-check-item"><span class="check-icon">•</span> Checking market gaps</div>
+            <div class="analysis-check-item"><span class="check-icon">•</span> Studying competition</div>
+            <div class="analysis-check-item"><span class="check-icon">•</span> Finding business opportunities</div>
+            <div class="analysis-check-item"><span class="check-icon">•</span> Checking financial feasibility</div>
+            <div class="analysis-check-item"><span class="check-icon">•</span> Finding suitable funding options</div>
+          </div>
+
+          <div class="analysis-progress-bar-wrapper">
+            <div class="analysis-progress-bar-fill" id="analysisProgressFill"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PAGE 3 — RESULTS OVERVIEW
+         ========================================================================== -->
+    <section class="view-section" id="view-results">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Your Local Business Opportunity</h1>
+            <p class="page-subtitle">Based on your Sidwan Bet (Ludhiana) location and customer demand analysis.</p>
+          </div>
+          <span class="trust-badge verified">🟢 Verified Data</span>
+        </div>
+
+        <!-- Primary Recommendation Card -->
+        <div class="hero-recommendation-card">
+          <div class="rec-header-row">
+            <span class="rec-badge">TOP MATCHED OPPORTUNITY</span>
+            <div class="score-pill-lg">
+              <span class="score-num" id="recScore">85 / 100</span>
+              <span class="score-label">Opportunity Score</span>
+            </div>
+          </div>
+          <h2 class="rec-title" id="recTitle">Dairy + Home Delivery</h2>
+          <p class="rec-desc" id="recDesc">Strong customer demand with an identifiable local market gap for unadulterated fresh milk delivery.</p>
+          <button class="btn btn-accent btn-lg" data-view-target="market">
+            Explore My Market →
+          </button>
+        </div>
+
+        <!-- Rural Business Viability Score (RBVS) & Distance Competition Container -->
+        <div id="rbvsContainer" style="margin: 2rem 0;"></div>
+
+        <!-- 4 Key Metric Cards -->
+        <div class="summary-cards-grid">
+          <div class="stat-card">
+            <label>Potential Customers</label>
+            <div class="val">11,200</div>
+            <span class="tag">In 5km radius</span>
+          </div>
+          <div class="stat-card">
+            <label>Local Demand</label>
+            <div class="val" style="color: var(--positive-green);">High</div>
+            <span class="tag">Unmet Gap</span>
+          </div>
+          <div class="stat-card">
+            <label>Competition</label>
+            <div class="val" style="color: var(--warning-orange);">Moderate</div>
+            <span class="tag">Room to Grow</span>
+          </div>
+          <div class="stat-card">
+            <label>Financial Fit</label>
+            <div class="val" style="color: var(--primary-green);">Good</div>
+            <span class="tag">Fits ₹1-3L Budget</span>
+          </div>
+        </div>
+
+        <!-- Why This Opportunity -->
+        <div class="reasons-box">
+          <h3>Why this opportunity?</h3>
+          <ul class="reasons-list">
+            <li><span class="green-check">✓</span> Strong local demand from 18,450 households</li>
+            <li><span class="green-check">✓</span> Large target customer segment (Families & Farmers)</li>
+            <li><span class="green-check">✓</span> Existing supply gap for pure unadulterated home delivery</li>
+            <li><span class="green-check">✓</span> Manageable competition with non-organized vendors</li>
+            <li><span class="green-check">✓</span> Fits within your ₹1.5 Lakh initial investment range</li>
+            <li><span class="green-check">✓</span> Eligible for 35% PMEGP Government Capital Subsidy</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PAGE 4 — MARKET & CUSTOMER BREAKDOWN
+         ========================================================================== -->
+    <section class="view-section" id="view-market">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Understand Your Customers</h1>
+            <p class="page-subtitle">Hyper-local household distribution and service gaps within 5 km.</p>
+          </div>
+          <span class="trust-badge verified">🟢 Verified Data</span>
+        </div>
+
+        <div class="summary-cards-grid" style="margin-bottom: 2rem;">
+          <div class="stat-card">
+            <label>Estimated Households</label>
+            <div class="val">18,450</div>
+          </div>
+          <div class="stat-card">
+            <label>Potential Customers</label>
+            <div class="val">11,200</div>
+          </div>
+          <div class="stat-card">
+            <label>Market Gap</label>
+            <div class="val" style="color: var(--positive-green);">High</div>
+          </div>
+        </div>
+
+        <div class="market-grid-2">
+          <!-- Customer Segments Visual Bars -->
+          <div class="card">
+            <h3 style="font-size: 1.1rem; font-weight: 800; margin-bottom: 1.25rem;">Customer Segments</h3>
+
+            <div class="segment-bar-wrapper">
+              <div class="segment-info"><span>Families</span><span>45%</span></div>
+              <div class="bar-bg"><div class="bar-fill" style="width: 45%;"></div></div>
+            </div>
+            <div class="segment-bar-wrapper">
+              <div class="segment-info"><span>Farmers</span><span>25%</span></div>
+              <div class="bar-bg"><div class="bar-fill" style="width: 25%;"></div></div>
+            </div>
+            <div class="segment-bar-wrapper">
+              <div class="segment-info"><span>Students</span><span>15%</span></div>
+              <div class="bar-bg"><div class="bar-fill" style="width: 15%;"></div></div>
+            </div>
+            <div class="segment-bar-wrapper">
+              <div class="segment-info"><span>Shops & Businesses</span><span>15%</span></div>
+              <div class="bar-bg"><div class="bar-fill" style="width: 15%;"></div></div>
+            </div>
+          </div>
+
+          <!-- Target Customer Spotlight -->
+          <div class="card card-accent">
+            <span class="trust-badge ai" style="margin-bottom: 0.5rem;">🔵 AI Insight</span>
+            <h3 style="font-size: 1.1rem; font-weight: 800; margin-bottom: 0.5rem;">Main Target Customer</h3>
+            <h4 style="font-size: 1.25rem; color: var(--primary-green); font-weight: 800; margin-bottom: 0.5rem;">Middle-Income Families</h4>
+            <p style="font-size: 0.9rem; color: var(--text-body); line-height: 1.6;">
+              Families within approximately 5 km who value reliable daily quality, pure unadulterated milk, and door-step convenience over unorganized local vendors.
+            </p>
+          </div>
+        </div>
+
+        <!-- Customer Needs Matrix Table -->
+        <div class="card" style="margin-bottom: 2rem;">
+          <h3 style="font-size: 1.1rem; font-weight: 800; margin-bottom: 0.5rem;">Customer Needs vs Availability</h3>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Customer Need</th>
+                <th>Current Local Availability</th>
+                <th>Opportunity Level</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Fresh Unadulterated Milk</strong></td>
+                <td><span class="badge-status medium">Medium</span></td>
+                <td><span class="badge-status high">High</span></td>
+              </tr>
+              <tr>
+                <td><strong>Scheduled Home Delivery</strong></td>
+                <td><span class="badge-status low">Low</span></td>
+                <td><span class="badge-status high">High</span></td>
+              </tr>
+              <tr>
+                <td><strong>Reliable Evening Supply</strong></td>
+                <td><span class="badge-status medium">Medium</span></td>
+                <td><span class="badge-status medium">Medium</span></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div style="margin-top: 1.25rem; background-color: var(--positive-bg); padding: 1rem; border-radius: var(--border-radius-md); border: 1px solid #BBF7D0; color: #14532D; font-weight: 700; font-size: 0.9rem;">
+            🟢 <strong>Market Gap Found:</strong> “Customers need reliable home delivery, but current local availability appears limited.”
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PAGE 5 — BUSINESS OPPORTUNITIES
+         ========================================================================== -->
+    <section class="view-section" id="view-opportunities">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Businesses That Fit Your Market</h1>
+            <p class="page-subtitle">Ranked by hyper-local feasibility score and customer demand.</p>
+          </div>
+          <span class="trust-badge ai">🔵 AI Ranked</span>
+        </div>
+
+        <div class="opp-grid" id="opportunitiesGridContainer">
+          <!-- Dynamic cards injected via script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PAGE 6 — FINANCIAL FEASIBILITY
+         ========================================================================== -->
+    <section class="view-section" id="view-financial">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Can You Afford This Business?</h1>
+            <p class="page-subtitle">Estimated financial outlay, monthly profitability and break-even calculations.</p>
+          </div>
+          <span class="trust-badge estimated">🟡 Estimated Data</span>
+        </div>
+
+        <div class="financial-matrix">
+          <div class="fin-breakdown-card">
+            <h3 style="font-size: 1.2rem; font-weight: 800; margin-bottom: 1rem;">Project Cost & Capital Structure</h3>
+
+            <div class="fin-row">
+              <label>Estimated Project Cost</label>
+              <span id="finProjectCost" style="font-weight: 700;">₹6,00,000</span>
+            </div>
+            <div class="fin-row">
+              <label>Your Investment (Self)</label>
+              <span id="finYourInvestment" style="font-weight: 700; color: var(--primary-green);">₹1,50,000</span>
+            </div>
+            <div class="fin-row">
+              <label>Funding / Loan Needed</label>
+              <span id="finFundingNeeded" style="font-weight: 700; color: var(--warning-orange);">₹4,50,000</span>
+            </div>
+
+            <h3 style="font-size: 1.2rem; font-weight: 800; margin: 1.5rem 0 1rem 0;">Monthly Profitability Projection</h3>
+
+            <div class="fin-row">
+              <label>Estimated Monthly Revenue</label>
+              <span id="finMonthlyRevenue" style="font-weight: 700;">₹1,65,000</span>
+            </div>
+            <div class="fin-row">
+              <label>Estimated Monthly Expenses</label>
+              <span id="finMonthlyExpenses" style="font-weight: 700;">₹1,23,000</span>
+            </div>
+            <div class="fin-row highlight">
+              <label>Estimated Monthly Profit</label>
+              <span id="finMonthlyProfit">₹42,000</span>
+            </div>
+            <div class="fin-row">
+              <label>Estimated Break-even</label>
+              <span id="finBreakEven" style="font-weight: 700;">14–18 months</span>
+            </div>
+          </div>
+
+          <div class="fin-score-side">
+            <div style="font-size: 0.8rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; margin-bottom: 0.5rem;">Financial Fit Index</div>
+            <div style="font-size: 2.25rem; font-weight: 900; color: var(--primary-green); margin-bottom: 0.5rem;" id="finFitScore">78 / 100</div>
+            <span class="badge-status high" style="margin-bottom: 1rem;">Good Financial Fit</span>
+            <p style="font-size: 0.825rem; color: var(--text-muted); line-height: 1.5;">
+              “The estimated investment is within the range you selected. Final costs should be verified with local suppliers before committing.”
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PAGE 7 — LOANS & GOVERNMENT SCHEMES
+         ========================================================================== -->
+    <section class="view-section" id="view-funding">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Funding Opportunities & Loan Recommendations</h1>
+            <p class="page-subtitle">Find government schemes and financing options that fit your business.</p>
+          </div>
+          <span class="trust-badge verified">🟢 Verified Govt Guidelines</span>
+        </div>
+
+        <div style="background-color: var(--accent-gold-light); padding: 1rem 1.25rem; border-radius: var(--border-radius-md); border: 1px solid var(--accent-gold-border); margin-bottom: 2.25rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
+          <strong style="color: #784703;" id="fundingReqNoticeText">Estimated Funding Requirement: ₹4,50,000</strong>
+          <span style="font-size: 0.85rem; color: #784703;">Matching 18 Government Schemes</span>
+        </div>
+
+        <!-- SECTION 1: RECOMMENDED FOR YOU (Top Matching Schemes) -->
+        <div style="margin-bottom: 3rem;">
+          <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.25rem; flex-wrap: wrap;">
+            <h2 style="font-size: 1.4rem; font-weight: 800; color: var(--text-dark); margin: 0;">⭐ Recommended for You</h2>
+            <span style="font-size: 0.8rem; font-weight: 700; color: var(--primary-green); background-color: var(--primary-green-light); padding: 0.25rem 0.75rem; border-radius: 9999px; border: 1px solid var(--primary-green-surface);">Prioritized by Your Business Profile</span>
+          </div>
+          <div id="bestMatchSpotlightContainer"></div>
+        </div>
+
+        <!-- SECTION 2: ALL FUNDING SCHEMES -->
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem;">
+            <h2 style="font-size: 1.4rem; font-weight: 800; color: var(--text-dark); margin: 0;">🏛️ All Funding Schemes</h2>
+            <span style="font-size: 0.85rem; color: var(--text-muted);">Explore all 18+ eligible government schemes</span>
+          </div>
+
+          <!-- Category Chips & Search Filter Bar -->
+          <div style="margin-bottom: 1.75rem; display: flex; flex-direction: column; gap: 1rem;">
+            <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;" id="schemeFilterChips">
+              <button class="filter-chip active" data-category="all" data-i18n="filterAll">All Schemes (18+)</button>
+              <button class="filter-chip" data-category="mudra" data-i18n="filterMudra">PM MUDRA</button>
+              <button class="filter-chip" data-category="subsidy" data-i18n="filterSubsidy">Capital Subsidies</button>
+              <button class="filter-chip" data-category="agri" data-i18n="filterAgri">Agri-Business</button>
+              <button class="filter-chip" data-category="artisan" data-i18n="filterArtisan">Artisans & Crafts</button>
+              <button class="filter-chip" data-category="guarantee" data-i18n="filterGuarantee">Credit Guarantee</button>
+            </div>
+            <div class="input-with-icon" style="max-width: 450px;">
+              <span class="input-icon">🔍</span>
+              <input type="text" class="input-control" id="schemeSearchInput" placeholder="Search 18+ schemes (e.g. Mudra, PMEGP, Subsidy)..." data-i18n-placeholder="schemeSearchPlaceholder">
+            </div>
+          </div>
+
+          <!-- SCHEME CARDS LIST -->
+          <div class="schemes-list" id="schemesListContainer"></div>
+        </div>
+
+        <p style="margin-top: 2.5rem; font-size: 0.8rem; color: var(--text-muted); text-align: center;">
+          * Disclaimer: Eligibility, loan terms, subsidy limits, and final approval are subject to latest official guidelines and lender assessment.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PAGE 8 — RISK ANALYSIS MATRIX
+         ========================================================================== -->
+    <section class="view-section" id="view-risk">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">What Could Go Wrong?</h1>
+            <p class="page-subtitle">Identify potential business risks early and plan mitigation actions.</p>
+          </div>
+          <span class="trust-badge ai">🔵 AI Risk Assessment</span>
+        </div>
+
+        <div class="risk-grid">
+          <div class="risk-card">
+            <div class="risk-card-header">
+              <h3>Market Risk</h3>
+              <span class="risk-level-tag medium">Medium</span>
+            </div>
+            <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+              Demand estimates should be validated locally before taking high loans.
+            </p>
+            <div class="risk-action-box">
+              🎯 <strong>Action:</strong> Run a small 2-week pilot with 20 local households.
+            </div>
+          </div>
+
+          <div class="risk-card">
+            <div class="risk-card-header">
+              <h3>Competition Risk</h3>
+              <span class="risk-level-tag low">Low</span>
+            </div>
+            <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+              Existing vendors focus on bulk supply rather than pure home delivery.
+            </p>
+            <div class="risk-action-box">
+              🎯 <strong>Action:</strong> Differentiate with a 100% purity guarantee tag.
+            </div>
+          </div>
+
+          <div class="risk-card">
+            <div class="risk-card-header">
+              <h3>Supply Risk</h3>
+              <span class="risk-level-tag medium">Medium</span>
+            </div>
+            <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+              Fodder and cattle feed prices fluctuate seasonally in winter.
+            </p>
+            <div class="risk-action-box">
+              🎯 <strong>Action:</strong> Lock in feed supply contracts with local stores early.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PAGE 9 — FINAL FEASIBILITY REPORT
+         ========================================================================== -->
+    <section class="view-section" id="view-report">
+      <div class="container container-narrow">
+        <div class="report-card">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem;">
+            <div>
+              <h1 style="font-size: 2rem; font-weight: 900; color: var(--primary-green);">UdyamMitra Business Feasibility Report</h1>
+              <p style="font-size: 0.9rem; color: var(--text-muted);">Location: Sidwan Bet, Ludhiana, Punjab | Date: Sept 2026</p>
+            </div>
+            <span class="trust-badge verified">🟢 Verified Analysis</span>
+          </div>
+
+          <div style="background-color: var(--primary-green-light); padding: 1.5rem; border-radius: var(--border-radius-lg); margin-bottom: 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+            <div>
+              <div style="font-size: 0.8rem; font-weight: 700; color: var(--primary-green); text-transform: uppercase;">Recommended Business</div>
+              <h2 style="font-size: 1.5rem; font-weight: 900; color: var(--text-dark);">Dairy + Home Delivery</h2>
+            </div>
+            <div style="text-align: right;">
+              <div style="font-size: 1.75rem; font-weight: 900; color: var(--primary-green);">82 / 100</div>
+              <span class="badge-status high">PROMISING OPPORTUNITY</span>
+            </div>
+          </div>
+
+          <h3 style="font-size: 1.2rem; font-weight: 800; margin-bottom: 1rem;">Scorecard Summary</h3>
+          <div class="summary-cards-grid" style="margin-bottom: 2rem;">
+            <div class="stat-card"><label>Customers</label><div class="val" style="font-size: 1.1rem;">Strong</div></div>
+            <div class="stat-card"><label>Demand</label><div class="val" style="font-size: 1.1rem; color: var(--positive-green);">High</div></div>
+            <div class="stat-card"><label>Market Gap</label><div class="val" style="font-size: 1.1rem; color: var(--positive-green);">High</div></div>
+            <div class="stat-card"><label>Funding Match</label><div class="val" style="font-size: 1.1rem; color: var(--primary-green);">92% PMEGP</div></div>
+          </div>
+
+          <h3 style="font-size: 1.2rem; font-weight: 800; margin-bottom: 1rem;">Your First 5 Steps</h3>
+          <div class="roadmap-list" style="margin-bottom: 2.5rem;">
+            <div class="roadmap-step-item">
+              <div class="roadmap-num">1</div>
+              <div>
+                <strong>Validate Demand With Local Customers</strong>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Conduct a 2-week pilot with 20 households to confirm daily order preference.</p>
+              </div>
+            </div>
+            <div class="roadmap-step-item">
+              <div class="roadmap-num">2</div>
+              <div>
+                <strong>Compare Cattle Feed & Equipment Suppliers</strong>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Obtain quotes from 3 local suppliers in Ludhiana district.</p>
+              </div>
+            </div>
+            <div class="roadmap-step-item">
+              <div class="roadmap-num">3</div>
+              <div>
+                <strong>Confirm Final Project Cost</strong>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Finalize initial capital outlays and working capital buffer.</p>
+              </div>
+            </div>
+            <div class="roadmap-step-item">
+              <div class="roadmap-num">4</div>
+              <div>
+                <strong>Apply for PMEGP Government Loan Scheme</strong>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Submit DPR via official KVIC online portal for 35% rural subsidy.</p>
+              </div>
+            </div>
+            <div class="roadmap-step-item">
+              <div class="roadmap-num">5</div>
+              <div>
+                <strong>Start With a Small Pilot Operation</strong>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Begin operations with initial capacity before expanding.</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <button class="btn btn-primary" id="btnPrintReport">🖨️ Download / Print Report</button>
+            <button class="btn btn-outline" data-view-target="questionnaire">🔄 Start New Analysis</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER BRANDING
+       ========================================================================== -->
+  <!-- ==========================================================================
+       FOOTER BRANDING
+       ========================================================================== -->
+  <footer style="background-color: var(--bg-card); border-top: 1px solid var(--border-color); padding: 2.5rem 0; margin-top: 4rem;">
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
+      <div style="display: flex; align-items: center; gap: 0.75rem;">
+        <img src="assets/UdyamMitra(1).png" alt="UdyamMitra Logo" style="height: 2rem; width: auto; object-fit: contain;">
+        <span style="font-size: 0.875rem; color: var(--text-muted);" data-i18n="footerCopyright">© 2026 UdyamMitra. Hyper-Local Decision Support Platform for Bharat.</span>
+      </div>
+      <div style="display: flex; gap: 1.25rem; font-size: 0.875rem; color: var(--text-muted);">
+        <a href="#" data-view-target="landing" data-i18n="footerHome">Home</a>
+        <a href="#" data-view-target="funding" data-i18n="footerGovtSchemes">Government Schemes</a>
+        <a href="#" data-view-target="login" data-i18n="footerPortal">Entrepreneur Portal</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       AI BUSINESS GUIDE FLOATING PANEL & DRAWER
+       ========================================================================== -->
+  <div class="ai-guide-floating">
+    <button class="ai-trigger-btn" id="aiTriggerBtn">
+      🤖 <span data-i18n="aiGuideBtnLabel">AI Business Guide</span>
+    </button>
+  </div>
+
+  <div class="ai-drawer" id="aiDrawer">
+    <div class="ai-drawer-header">
+      <span data-i18n="aiDrawerHeaderTitle">🤖 Your AI Business Guide</span>
+      <button id="aiCloseBtn" style="color: white; font-size: 1.25rem;">✕</button>
+    </div>
+    <div class="ai-drawer-body">
+      <div class="ai-msg-box" id="aiMsgBox">
+        “Based on your location, customer demand, investment capacity and market gap, this business appears promising. Validate the opportunity locally before taking a loan.”
+      </div>
+
+      <div class="ai-quick-prompts">
+        <button class="quick-prompt-btn" data-prompt="why_this_business" data-i18n="aiPromptWhy">💡 Why this business?</button>
+        <button class="quick-prompt-btn" data-prompt="explain_score" data-i18n="aiPromptExplain">📊 Explain my score</button>
+        <button class="quick-prompt-btn" data-prompt="show_another" data-i18n="aiPromptShowAnother">🔄 Show another option</button>
+        <button class="quick-prompt-btn" id="btnVoiceAsk" data-i18n="aiPromptVoice">🎙️ Ask by Voice</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       GENERIC MODAL OVERLAY
+       ========================================================================== -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-card">
+      <button id="modalCloseBtn" style="position: absolute; top: 1rem; right: 1rem; font-size: 1.25rem; color: var(--text-muted);">✕</button>
+      <h3 id="modalTitle" style="font-size: 1.25rem; font-weight: 800; margin-bottom: 1rem; color: var(--text-dark);">Modal Title</h3>
+      <div id="modalBody">
+        Modal content goes here...
+      </div>
+    </div>
+  <!-- ==========================================================================
+       LOAN APPLICATION PREPARATION FLOW MODAL
+       ========================================================================== -->
+  <div class="modal-overlay" id="loanAppModalOverlay">
+    <div class="loan-app-modal-card">
+      <div class="loan-modal-header">
+        <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+          <span class="trust-badge verified" id="loanModalSchemeCategory" data-i18n="loanModalSchemeTag">🏛️ Scheme</span>
+          <h2 id="loanModalSchemeTitle" style="font-size: 1.25rem; font-weight: 900; color: var(--text-dark); margin: 0;">Scheme Title</h2>
+        </div>
+        <button class="modal-close-btn" id="loanModalCloseBtn">✕</button>
+      </div>
+
+      <!-- Stepper Progress Header -->
+      <div class="loan-flow-stepper">
+        <div class="stepper-step active" id="loanStepNode1">
+          <span class="step-num">1</span>
+          <span class="step-label" data-i18n="loanStep1Label">Documents Checklist</span>
+        </div>
+        <div class="stepper-line" id="loanStepLine1"></div>
+        <div class="stepper-step" id="loanStepNode2">
+          <span class="step-num">2</span>
+          <span class="step-label" data-i18n="loanStep2Label">Application Process</span>
+        </div>
+        <div class="stepper-line" id="loanStepLine2"></div>
+        <div class="stepper-step" id="loanStepNode3">
+          <span class="step-num">3</span>
+          <span class="step-label" data-i18n="loanStep3Label">Official Apply</span>
+        </div>
+      </div>
+
+      <!-- Modal Body Container -->
+      <div class="loan-modal-body" id="loanModalBody">
+        <!-- Injected dynamically via JS based on current step -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

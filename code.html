@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VoxScan - Precision Media Transformation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Sora:wght@100..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#5d5f5f",
+                        "surface-bright": "#3a3939",
+                        "secondary-container": "#00eefc",
+                        "on-primary-fixed-variant": "#454747",
+                        "on-primary-fixed": "#1a1c1c",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "outline": "#8e9192",
+                        "surface-container": "#201f1f",
+                        "inverse-surface": "#e5e2e1",
+                        "primary-fixed": "#e2e2e2",
+                        "surface": "#131313",
+                        "tertiary-fixed": "#e3e2e6",
+                        "surface-container-high": "#2a2a2a",
+                        "on-primary-container": "#636465",
+                        "primary": "#ffffff",
+                        "on-surface-variant": "#c4c7c8",
+                        "secondary-fixed-dim": "#00dbe9",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#004f54",
+                        "on-tertiary-fixed-variant": "#46474a",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-tertiary-container": "#636467",
+                        "surface-container-low": "#1c1b1b",
+                        "tertiary-container": "#e2e1e6",
+                        "tertiary-fixed-dim": "#c7c6ca",
+                        "on-secondary": "#00363a",
+                        "on-secondary-container": "#00686f",
+                        "on-tertiary": "#2f3034",
+                        "on-secondary-fixed": "#002022",
+                        "primary-container": "#e2e2e2",
+                        "surface-dim": "#131313",
+                        "inverse-on-surface": "#313030",
+                        "background": "#131313",
+                        "on-error": "#690005",
+                        "on-primary": "#2f3131",
+                        "outline-variant": "#444748",
+                        "surface-tint": "#c6c6c6",
+                        "tertiary": "#fffeff",
+                        "on-background": "#e5e2e1",
+                        "secondary": "#d3fbff",
+                        "secondary-fixed": "#7df4ff",
+                        "error-container": "#93000a",
+                        "on-tertiary-fixed": "#1a1b1f",
+                        "surface-container-highest": "#353534",
+                        "error": "#ffb4ab",
+                        "on-surface": "#e5e2e1",
+                        "surface-variant": "#353534"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "container-max": "1200px",
+                        "base": "8px",
+                        "margin-desktop": "64px",
+                        "stack-md": "24px",
+                        "stack-lg": "48px",
+                        "gutter": "24px",
+                        "stack-sm": "12px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["JetBrains Mono"],
+                        "headline-lg-mobile": ["Sora"],
+                        "body-md": ["Hanken Grotesk"],
+                        "button-text": ["Hanken Grotesk"],
+                        "headline-md": ["Sora"],
+                        "headline-xl": ["Sora"],
+                        "headline-lg": ["Sora"],
+                        "body-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "button-text": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        .top-light-highlight {
+            box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.1);
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 15px rgba(0, 219, 233, 0.2);
+            border-color: rgba(0, 219, 233, 0.5);
+        }
+        .glow-effect {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60vw;
+            height: 60vw;
+            background: radial-gradient(circle, rgba(226, 226, 226, 0.05) 0%, rgba(19, 19, 19, 0) 70%);
+            pointer-events: none;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md min-h-screen flex flex-col selection:bg-secondary-fixed-dim selection:text-on-secondary-fixed">
+<!-- Splash / Hero Section -->
+<div class="min-h-screen flex flex-col items-center justify-center relative w-full border-b border-outline-variant overflow-hidden shrink-0">
+<div class="glow-effect"></div>
+<div class="text-center flex flex-col gap-stack-sm items-center z-10 px-margin-mobile">
+<h1 class="font-headline-xl text-5xl md:text-[80px] text-primary tracking-tight leading-none mb-2">VoxScan</h1>
+<p class="font-body-lg text-lg md:text-2xl text-on-surface-variant font-light tracking-wide opacity-80 max-w-2xl mx-auto">Precision Media Transformation at Your Fingertips.</p>
+</div>
+<div class="absolute bottom-12 left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 text-on-surface-variant opacity-60">
+<span class="font-label-caps text-label-caps tracking-widest">SCROLL</span>
+<span class="material-symbols-outlined animate-bounce">arrow_downward</span>
+</div>
+</div>
+<div class="flex flex-1 w-full relative">
+<!-- SideNavBar -->
+<nav class="hidden md:flex sticky top-0 h-screen flex-col pt-20 pb-8 z-40 bg-surface-container border-r border-outline-variant w-64 shrink-0">
+<div class="px-6 mb-8 flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed-dim flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed text-sm font-bold" style="font-variation-settings: 'FILL' 1;">graphic_eq</span>
+</div>
+<div>
+<h2 class="text-headline-md font-headline-md text-primary tracking-tighter">VoxScan Studio</h2>
+<p class="text-label-caps font-label-caps text-on-surface-variant">Media Transformation</p>
+</div>
+</div>
+<div class="px-4 mb-6">
+<button class="w-full bg-primary-fixed text-on-primary-fixed font-button-text text-button-text py-3 rounded-lg flex items-center justify-center gap-2 hover:bg-white transition-colors duration-200">
+<span class="material-symbols-outlined text-sm">add</span>
+                Start New Scan
+            </button>
+</div>
+<ul class="flex-1 space-y-1">
+<li>
+<a class="flex items-center gap-3 bg-transparent text-secondary-fixed-dim border-l-4 border-secondary-fixed-dim px-4 py-3 font-bold translate-x-1 transition-transform bg-surface-container-high" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-body-md font-body-md">Home</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 hover:bg-surface-container-high hover:text-primary transition-all border-l-4 border-transparent" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="text-body-md font-body-md">Image to Text</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 hover:bg-surface-container-high hover:text-primary transition-all border-l-4 border-transparent" href="#">
+<span class="material-symbols-outlined">audiotrack</span>
+<span class="text-body-md font-body-md">Image to Audio</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 hover:bg-surface-container-high hover:text-primary transition-all border-l-4 border-transparent" href="#">
+<span class="material-symbols-outlined">keyboard_voice</span>
+<span class="text-body-md font-body-md">Text to Audio</span>
+</a>
+</li>
+</ul>
+<ul class="mt-auto space-y-1 border-t border-outline-variant pt-4 mx-4">
+<li>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-2 hover:bg-surface-container-high hover:text-primary transition-all rounded-md" href="#">
+<span class="material-symbols-outlined text-sm">download</span>
+<span class="text-body-md font-body-md text-sm">Export</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-2 hover:bg-surface-container-high hover:text-primary transition-all rounded-md" href="#">
+<span class="material-symbols-outlined text-sm">settings</span>
+<span class="text-body-md font-body-md text-sm">Settings</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-2 hover:bg-surface-container-high hover:text-primary transition-all rounded-md" href="#">
+<span class="material-symbols-outlined text-sm">logout</span>
+<span class="text-body-md font-body-md text-sm">Logout</span>
+</a>
+</li>
+</ul>
+</nav>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col min-w-0 min-h-screen">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-30 flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 mx-auto bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+<div class="flex items-center md:hidden">
+<h1 class="text-headline-md font-headline-md font-bold text-primary tracking-tighter">VoxScan</h1>
+</div>
+<div class="hidden md:block"></div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-secondary-fixed-dim font-bold text-label-caps font-label-caps tracking-wider hover:text-secondary-fixed-dim transition-colors duration-200" href="#">HOME</a>
+<a class="text-on-surface-variant font-medium text-label-caps font-label-caps tracking-wider hover:text-secondary-fixed-dim transition-colors duration-200 flex items-center gap-1" href="#">
+                        LANGUAGE <span class="material-symbols-outlined text-[16px]">expand_more</span>
+</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-secondary-fixed-dim transition-colors scale-95 duration-150 rounded-full hover:bg-surface-container p-2">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Dashboard Content -->
+<main class="flex-1 flex flex-col md:flex-row items-center justify-center p-margin-mobile md:p-margin-desktop gap-gutter max-w-container-max mx-auto w-full py-20">
+<!-- Left Column: Actions -->
+<div class="w-full md:w-1/2 flex flex-col gap-stack-lg z-10">
+<div class="space-y-4">
+<h2 class="text-headline-xl font-headline-xl text-primary md:text-[56px] leading-tight">Transform Media with Precision.</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-md">Studio-grade tools to convert images to text, text to lifelike audio, and analyze complex visual data instantly.</p>
+</div>
+<div class="flex flex-col gap-stack-sm max-w-md">
+<!-- Action Cards -->
+<button class="w-full group flex items-center justify-between p-6 bg-surface-container rounded-xl border border-outline-variant top-light-highlight transition-all duration-300 hover:-translate-y-1 glow-hover text-left">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface flex items-center justify-center border border-outline-variant group-hover:border-secondary-fixed-dim transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-secondary-fixed-dim transition-colors">description</span>
+</div>
+<div>
+<h3 class="text-headline-md font-headline-md text-primary text-lg">Image to Text</h3>
+<p class="text-body-md font-body-md text-on-surface-variant text-sm mt-1">Extract highly accurate text from any image.</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary-fixed-dim opacity-0 group-hover:opacity-100 transition-all transform translate-x-[-10px] group-hover:translate-x-0">arrow_forward</span>
+</button>
+<button class="w-full group flex items-center justify-between p-6 bg-surface-container rounded-xl border border-outline-variant top-light-highlight transition-all duration-300 hover:-translate-y-1 glow-hover text-left">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface flex items-center justify-center border border-outline-variant group-hover:border-secondary-fixed-dim transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-secondary-fixed-dim transition-colors">audiotrack</span>
+</div>
+<div>
+<h3 class="text-headline-md font-headline-md text-primary text-lg">Image to Audio</h3>
+<p class="text-body-md font-body-md text-on-surface-variant text-sm mt-1">Generate descriptive audio from visual inputs.</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary-fixed-dim opacity-0 group-hover:opacity-100 transition-all transform translate-x-[-10px] group-hover:translate-x-0">arrow_forward</span>
+</button>
+<button class="w-full group flex items-center justify-between p-6 bg-surface-container rounded-xl border border-outline-variant top-light-highlight transition-all duration-300 hover:-translate-y-1 glow-hover text-left">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface flex items-center justify-center border border-outline-variant group-hover:border-secondary-fixed-dim transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-secondary-fixed-dim transition-colors">keyboard_voice</span>
+</div>
+<div>
+<h3 class="text-headline-md font-headline-md text-primary text-lg">Text to Audio</h3>
+<p class="text-body-md font-body-md text-on-surface-variant text-sm mt-1">Convert scripts to natural-sounding voiceovers.</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary-fixed-dim opacity-0 group-hover:opacity-100 transition-all transform translate-x-[-10px] group-hover:translate-x-0">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Right Column: Hero Image -->
+<div class="w-full md:w-1/2 h-[500px] relative rounded-2xl overflow-hidden border border-outline-variant bg-surface-container-lowest flex items-center justify-center shadow-2xl md:h-[500px]">
+<div class="absolute inset-0 bg-gradient-to-tr from-surface-container-lowest via-transparent to-surface-container-low opacity-50"></div>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none"><div class="w-64 h-64 bg-secondary-fixed-dim/20 rounded-full blur-[100px]"></div></div>
+<img alt="" class="w-full h-full object-cover object-center absolute inset-0 z-0 opacity-80 mix-blend-lighten" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHYcxNc6Z7-JrBwhJIbcNZA5bX8dWDNYodwPiyLyPZBfsZPmUllf4ZTaGG36pfDUSOGmnBQy5Blkk-kSJC9ZBkLLM_ov6PhNr9EImEByw78xzDiw3uVP8JzeyuZAiqczv09ByZSfvvSSdRBw3krcCC35DtI3vS1Ldy-WSdo7_V4RfblDNBrVFO3zwlcKG9dxGqkZMsmqaORiN3JduL5fHYHZxn_CvxH0ZJLfHUs79DppdJ_jK3earnOCq4WNmJG0hEuco"/>
+<!-- Overlay UI element to ground it in the app context -->
+<div class="absolute bottom-8 left-8 right-8 z-10">
+<div class="bg-surface-container/80 backdrop-blur-md border border-outline-variant rounded-xl p-4 top-light-highlight flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-secondary-fixed-dim animate-pulse shadow-[0_0_8px_#00dbe9]"></div>
+<span class="text-label-caps font-label-caps text-on-surface">SYSTEM READY</span>
+</div>
+<span class="text-label-caps font-label-caps text-on-surface-variant">v2.4.1</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-8 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-4 bg-surface-container-lowest border-t border-outline-variant mt-auto">
+<p class="text-label-caps font-label-caps text-on-surface-variant text-xs">© 2024 VoxScan AI. Precision Media Conversion.</p>
+<div class="flex gap-6">
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-secondary-fixed-dim transition-opacity opacity-80 hover:opacity-100 text-xs" href="#">Terms of Service</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-secondary-fixed-dim transition-opacity opacity-80 hover:opacity-100 text-xs" href="#">Privacy Policy</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-secondary-fixed-dim transition-opacity opacity-80 hover:opacity-100 text-xs" href="#">Help Center</a>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
